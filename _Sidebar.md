@@ -5,13 +5,7 @@
     * [[Tech Talks]]
     * [[Manifesto]]
 * Oculus
-    * [[Architecture]]
-    * [[Exception Handling]]
-    * [[Implementation Plans]]
-    * [[Stretch Goals]]
-    * [[Simulation]]
-        * [[Monte Carlo Engine]]
-    * [[Open Questions]]
+    * [[General Practices]]
 * Scanning
     * [[Simul8]]
     * [[Trajectory Generator]]
