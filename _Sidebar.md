@@ -5,7 +5,7 @@
     * [[Tech Talks]]
     * [[Manifesto]]
 * Oculus
-    * [[General Practices]]
+    * [[Oculus General Practices]]
 * Scanning
     * [[Simul8]]
     * [[Trajectory Generator]]
