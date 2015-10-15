@@ -1,10 +1,10 @@
-* [[Home]]
+* Home
     * [[Getting Started]]
     * [[Installing Dependencies]]
     * [[Editing the Wiki]]
     * [[Tech Talks]]
     * [[Manifesto]]
-* Plans
+* Oculus
     * [[Architecture]]
     * [[Exception Handling]]
     * [[Implementation Plans]]
@@ -12,16 +12,8 @@
     * [[Simulation]]
         * [[Monte Carlo Engine]]
     * [[Open Questions]]
-* Implementation
+* Scanning
     * [[Simul8]]
     * [[Trajectory Generator]]
     * [[System Alarms]]
     * [[Thrusters]]
-* [[Code Policy]]
-    * [[ROS Conventions]]
-    * [[Other Conventions]]
-* Tribal Knowledge
-    * [[SSH into the sub]]
-    * [[ROS things]]
-    * [[Git]]
-    * [[Glossary]]
